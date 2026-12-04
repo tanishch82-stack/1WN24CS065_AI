@@ -1,3 +1,5 @@
+# week_1
+
 def vaccum_cleaning_agent(loc,status):
     if status=="dirty":
          print("clean the room(pick the dust)")
